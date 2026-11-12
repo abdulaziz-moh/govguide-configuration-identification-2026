@@ -35,13 +35,13 @@ Names for the roles must be recorded by the team before approval decisions.
 
 ## Reproduce the initial snapshot
 
-The annotated snapshot tag is BL1-candidate-20261112-r2. The intended formally approved baseline is BL1.
+The annotated snapshot tag is BL1-candidate-20261112-r3. The intended formally approved baseline is BL1.
 Group approval is pending and will be recorded before BL1 is created.
 
 ```sh
 git clone https://github.com/abdulaziz-moh/govguide-configuration-identification-2026.git
 cd govguide-configuration-identification-2026
-git checkout BL1-candidate-20261112-r2
+git checkout BL1-candidate-20261112-r3
 python tests/verify_inventory.py
 ```
 
