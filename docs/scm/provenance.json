@@ -1,0 +1,141 @@
+{
+  "record_date": "2026-11-12",
+  "sources": [
+    {
+      "location": "docs/scm/govguide-scmp.docx",
+      "sha256": "dff4e649adde260a12e9a475dbceb9b023315193a07bc6a69ef8c83de7f3f3c3",
+      "source_file": "govguide-scmp.docx"
+    },
+    {
+      "location": "docs/scm/govguide-scmp.pdf",
+      "sha256": "25142c869e5716f507cf42ce18465996e5ef013f98d891c53c4a4b7902aa0e15",
+      "source_file": "govguide-scmp.pdf"
+    },
+    {
+      "location": "docs/reference-requirements/legacy-srs.docx",
+      "sha256": "71b2f7f7bb91db387e2d08539540e3918aa1274a23403a19bdec91ba98991644",
+      "source_file": "govguide  - SRS.docx"
+    },
+    {
+      "location": "docs/reference-requirements/legacy-srs.pdf",
+      "sha256": "e17cbaa8cef075d8c72c6a73cc43b0a5dbdc6c5cb64d93a9f0103197d82ab336",
+      "source_file": "govguide  - SRS.pdf"
+    },
+    {
+      "location": "docs/reference-design/homepage.png",
+      "sha256": "32458e7a59f0d71daf8f61276bb64fa969008ef1a616074c4eecbbac6751d8b1",
+      "source_file": "homepage.png"
+    },
+    {
+      "location": "docs/reference-design/legacy-data-model.png",
+      "sha256": "de1c544b757b4cb2bb43d57003d88475525ddcbdb1af36c948ebab64e4c6f2ff",
+      "source_file": "GOVGUIDE.png"
+    },
+    {
+      "location": "docs/reference-user/legacy-web-readme.md",
+      "sha256": "68aee9d8445317757a964eac6ed93008380c41b1dd7de36cfa72cbd1674d5318",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "README.md"
+    },
+    {
+      "location": "src/reference-web/accounts/templates/accounts/login.html",
+      "sha256": "00e2412f08a406b10d0e718410c7d5ff9351bf0d2ad01b2d3680e3d2c8a12cec",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "accounts/templates/accounts/login.html"
+    },
+    {
+      "location": "src/reference-web/accounts/templates/accounts/base_forms.html",
+      "sha256": "c1be2ccae0c66c4f7c8a8a404abf53bb9f7bc76120ae20fd819d4444ae6f1da3",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "accounts/templates/accounts/base_forms.html"
+    },
+    {
+      "location": "src/reference-web/accounts/static/accounts/css/account_styles.css",
+      "sha256": "80c34bdb3a70ea4a9b12c5621027c3d29fe264ffea1c165928cd16a7a02d08fe",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "accounts/static/accounts/css/account_styles.css"
+    },
+    {
+      "location": "src/reference-web/processes/templates/processes/list.html",
+      "sha256": "791d72e82b384066978f478eb0435fc013e26da400aa7d957821d6c10a57f7c2",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "processes/templates/processes/list.html"
+    },
+    {
+      "location": "src/reference-web/processes/templates/processes/detail.html",
+      "sha256": "91a058a2a1eac2f1ec3722f422627447e28e6f66938eb8dd84a0bdd419af2283",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "processes/templates/processes/detail.html"
+    },
+    {
+      "location": "src/reference-web/processes/templates/processes/base_process.html",
+      "sha256": "b0317d61183ca8c21c7f4e7966d78e18a7484256878b7e7387fd166291c6a3f1",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "processes/templates/processes/base_process.html"
+    },
+    {
+      "location": "src/reference-web/processes/templates/processes/partials/process_items.html",
+      "sha256": "a6536bd74bcaf349332117788eee8fa270e8dd3b6ec5cc1efd92fcad7c415d40",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "processes/templates/processes/partials/process_items.html"
+    },
+    {
+      "location": "src/reference-web/processes/templates/processes/partials/comments.html",
+      "sha256": "4e9e2ff8fefc51bf09e9590dd25c30a2c55a27b3ca2a3bbfbc26429c2be72347",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "processes/templates/processes/partials/comments.html"
+    },
+    {
+      "location": "src/reference-web/processes/migrations/0001_initial.py",
+      "sha256": "f9ddd75c38ea90b840c6e2f06bf6870d0084b87c93f5d0b0f06bb587b519c65c",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "processes/migrations/0001_initial.py"
+    },
+    {
+      "location": "src/reference-web/processes/migrations/0002_appcomment.py",
+      "sha256": "782a0207540d6ccafeeae61b610416de6372adfb0c297625d5552d795607b6fb",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "processes/migrations/0002_appcomment.py"
+    },
+    {
+      "location": "src/reference-web/requirements.txt",
+      "sha256": "3ac95be5d4b87fb8dbd1bfbe9a4d453624e89609a2e435d7efb6298dee3a91e6",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "requirements.txt"
+    },
+    {
+      "location": "src/reference-mobile/process_model.dart",
+      "sha256": "c55b61d804e9fa94ac7b5e5bb99b0d63c0fc5b0001a96424d455c3839bd7b308",
+      "source_repository": "GOVGUIDE_MOBILE",
+      "source_commit": "7bec5929c28b4ef143c15e9f204e4b3d52920e4b",
+      "source_path": "lib/models/process_model.dart"
+    },
+    {
+      "location": "tests/reference-web/accounts/tests.py",
+      "sha256": "9ab6c6191360e63c1b4c9b5659aef348a743c9e078be68190917369e4e9563e8",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "accounts/tests.py"
+    },
+    {
+      "location": "tests/reference-web/processes/tests.py",
+      "sha256": "9ab6c6191360e63c1b4c9b5659aef348a743c9e078be68190917369e4e9563e8",
+      "source_repository": "GovGuide",
+      "source_commit": "c95ca7b49f958a3eafe760fe301075e9442bcf0c",
+      "source_path": "processes/tests.py"
+    }
+  ],
+  "scope": "Selected source files and documents preserved for configuration identification."
+}

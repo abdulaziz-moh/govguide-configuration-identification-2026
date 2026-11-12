@@ -1,0 +1,22 @@
+{
+  "date_utc": "2026-11-12T05:00:17.432230+00:00",
+  "result": "PASS",
+  "ci_count": 39,
+  "actual_ci_count": 19,
+  "planned_ci_count": 20,
+  "identified_file_count": 34,
+  "source_hashes_checked": 21,
+  "required_categories": [
+    "Config",
+    "Data",
+    "Design",
+    "Reqs",
+    "Source",
+    "Test",
+    "User"
+  ],
+  "manifest_file_count": null,
+  "scope": "Identification, paths, category coverage, source hashes, and manifest when present.",
+  "functional_tests": "Pending prototype verification.",
+  "manifest_note": "The final manifest check is recorded in the submission baseline receipt."
+}

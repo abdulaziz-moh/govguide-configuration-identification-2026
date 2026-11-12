@@ -1,0 +1,532 @@
+{
+  "project": "GovGuide",
+  "inventory_id": "GG-DOC-002",
+  "version": "1.1",
+  "date": "2026-11-12",
+  "snapshot_tag": "BL1-candidate-20261112",
+  "items": [
+    {
+      "ci_id": "GG-DOC-001",
+      "name": "Software Configuration Management Plan",
+      "version": "1.4",
+      "owner_role": "SCM",
+      "category": "SCM",
+      "status": "Packaged",
+      "locations": [
+        "docs/scm/govguide-scmp.docx",
+        "docs/scm/govguide-scmp.pdf"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DOC-002",
+      "name": "Configuration Item Inventory",
+      "version": "1.1",
+      "owner_role": "SCM",
+      "category": "SCM",
+      "status": "Packaged",
+      "locations": [
+        "docs/scm/govguide-ci-inventory.docx",
+        "docs/scm/govguide-ci-inventory.pdf",
+        "docs/scm/ci-inventory.json"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DOC-007",
+      "name": "Identification and Naming Rules",
+      "version": "1.0",
+      "owner_role": "SCM",
+      "category": "SCM",
+      "status": "Packaged",
+      "locations": [
+        "docs/scm/govguide-ci-identification-rules.docx",
+        "docs/scm/govguide-ci-identification-rules.pdf"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-REC-002",
+      "name": "Initial Baseline Record",
+      "version": "1.0",
+      "owner_role": "SCM",
+      "category": "SCM",
+      "status": "Packaged",
+      "locations": [
+        "docs/scm/baselines/govguide-initial-baseline.docx",
+        "docs/scm/baselines/govguide-initial-baseline.pdf"
+      ],
+      "included_in_snapshot": true,
+      "note": "The candidate snapshot is recorded. Formal BL1 approval is pending."
+    },
+    {
+      "ci_id": "GG-DOC-101",
+      "name": "Earlier GovGuide Requirements",
+      "version": "1.0",
+      "owner_role": "Docs",
+      "category": "Reqs",
+      "status": "Reference",
+      "locations": [
+        "docs/reference-requirements/legacy-srs.docx",
+        "docs/reference-requirements/legacy-srs.pdf"
+      ],
+      "included_in_snapshot": true,
+      "note": "Earlier mobile scope. Review and revise before adopting it for the web-first system."
+    },
+    {
+      "ci_id": "GG-DSN-101",
+      "name": "Homepage UI Reference",
+      "version": "Unmarked",
+      "owner_role": "Docs",
+      "category": "Design",
+      "status": "Reference",
+      "locations": [
+        "docs/reference-design/homepage.png"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DSN-102",
+      "name": "Earlier Data Model Diagram",
+      "version": "Unmarked",
+      "owner_role": "Dev",
+      "category": "Design",
+      "status": "Reference",
+      "locations": [
+        "docs/reference-design/legacy-data-model.png"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DOC-102",
+      "name": "Legacy Web User Guide",
+      "version": "c95ca7b",
+      "owner_role": "Docs",
+      "category": "User",
+      "status": "Reference",
+      "locations": [
+        "docs/reference-user/legacy-web-readme.md"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-SRC-101",
+      "name": "Legacy Login UI Files",
+      "version": "c95ca7b",
+      "owner_role": "Dev",
+      "category": "Source",
+      "status": "Reference",
+      "locations": [
+        "src/reference-web/accounts/templates/accounts/login.html",
+        "src/reference-web/accounts/templates/accounts/base_forms.html",
+        "src/reference-web/accounts/static/accounts/css/account_styles.css"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-SRC-102",
+      "name": "Legacy Service UI Templates",
+      "version": "c95ca7b",
+      "owner_role": "Dev",
+      "category": "Source",
+      "status": "Reference",
+      "locations": [
+        "src/reference-web/processes/templates/processes/list.html",
+        "src/reference-web/processes/templates/processes/detail.html",
+        "src/reference-web/processes/templates/processes/base_process.html",
+        "src/reference-web/processes/templates/processes/partials/process_items.html",
+        "src/reference-web/processes/templates/processes/partials/comments.html"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DAT-101",
+      "name": "Legacy Schema Scripts",
+      "version": "c95ca7b",
+      "owner_role": "Dev",
+      "category": "Data",
+      "status": "Reference",
+      "locations": [
+        "src/reference-web/processes/migrations/0001_initial.py",
+        "src/reference-web/processes/migrations/0002_appcomment.py"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-CFG-101",
+      "name": "Legacy Dependency File",
+      "version": "c95ca7b",
+      "owner_role": "Dev",
+      "category": "Config",
+      "status": "Reference",
+      "locations": [
+        "src/reference-web/requirements.txt"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-SRC-103",
+      "name": "Legacy Mobile Process Model",
+      "version": "7bec592",
+      "owner_role": "Dev",
+      "category": "Source",
+      "status": "Reference",
+      "locations": [
+        "src/reference-mobile/process_model.dart"
+      ],
+      "included_in_snapshot": true,
+      "note": "A selected model file for future-client reference."
+    },
+    {
+      "ci_id": "GG-TST-101",
+      "name": "Existing Test Templates",
+      "version": "c95ca7b",
+      "owner_role": "QA",
+      "category": "Test",
+      "status": "Template",
+      "locations": [
+        "tests/reference-web/accounts/tests.py",
+        "tests/reference-web/processes/tests.py"
+      ],
+      "included_in_snapshot": true,
+      "note": "These files contain test skeletons. They establish no functional test result."
+    },
+    {
+      "ci_id": "GG-DOC-005",
+      "name": "Repository and Reading Guide",
+      "version": "1.0",
+      "owner_role": "Docs",
+      "category": "User",
+      "status": "Packaged",
+      "locations": [
+        "README.md",
+        "releases/README.md"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-TST-002",
+      "name": "Identification Check and Checklist",
+      "version": "1.0",
+      "owner_role": "QA",
+      "category": "Test",
+      "status": "Packaged",
+      "locations": [
+        "tests/verify_inventory.py",
+        "tests/identification-checklist.md"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-REC-005",
+      "name": "Identification Check Results",
+      "version": "1.0",
+      "owner_role": "QA",
+      "category": "Test",
+      "status": "Packaged",
+      "locations": [
+        "docs/scm/verification/identification-check.json"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-CFG-003",
+      "name": "Repository Ignore Rules",
+      "version": "1.0",
+      "owner_role": "SCM",
+      "category": "Config",
+      "status": "Packaged",
+      "locations": [
+        ".gitignore"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-REC-004",
+      "name": "Source Provenance Map",
+      "version": "1.0",
+      "owner_role": "SCM",
+      "category": "SCM",
+      "status": "Packaged",
+      "locations": [
+        "docs/scm/provenance.json"
+      ],
+      "included_in_snapshot": true,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DOC-003",
+      "name": "Web Requirements and Acceptance Checks",
+      "version": "TBD",
+      "owner_role": "Docs",
+      "category": "Reqs",
+      "status": "Planned",
+      "locations": [
+        "docs/requirements.md"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DSN-001",
+      "name": "Web Screen Designs",
+      "version": "TBD",
+      "owner_role": "Docs",
+      "category": "Design",
+      "status": "Planned",
+      "locations": [
+        "docs/design/web/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-SRC-001",
+      "name": "Web Sign In and Session Flow",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Source",
+      "status": "Planned",
+      "locations": [
+        "src/web/auth/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-SRC-002",
+      "name": "Web Catalogue Search and Guide Details",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Source",
+      "status": "Planned",
+      "locations": [
+        "src/web/services/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-SRC-003",
+      "name": "Server Services and Access Control",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Source",
+      "status": "Planned",
+      "locations": [
+        "src/server/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DOC-004",
+      "name": "Interface and Data Contracts",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Design",
+      "status": "Planned",
+      "locations": [
+        "docs/interfaces/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-SRC-004",
+      "name": "Admin and Agency Workflows",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Source",
+      "status": "Planned",
+      "locations": [
+        "src/admin/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-SRC-005",
+      "name": "Support and Ticket Workflow",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Source",
+      "status": "Planned",
+      "locations": [
+        "src/support/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DAT-001",
+      "name": "Service Guide Content and Source Log",
+      "version": "TBD",
+      "owner_role": "Docs",
+      "category": "Data",
+      "status": "Planned",
+      "locations": [
+        "src/data/service-guides/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DAT-002",
+      "name": "Web Database Schema and Migrations",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Data",
+      "status": "Planned",
+      "locations": [
+        "src/data/schema/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DAT-003",
+      "name": "Demo Service Data",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Data",
+      "status": "Planned",
+      "locations": [
+        "src/data/demo/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-CFG-001",
+      "name": "Build and Dependency Settings",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Config",
+      "status": "Planned",
+      "locations": [
+        "src/config/build/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-CFG-002",
+      "name": "Safe Environment and Deploy Settings",
+      "version": "TBD",
+      "owner_role": "QA",
+      "category": "Config",
+      "status": "Planned",
+      "locations": [
+        "src/config/deploy/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-SRC-006",
+      "name": "Future Mobile Client",
+      "version": "TBD",
+      "owner_role": "Dev",
+      "category": "Source",
+      "status": "Planned",
+      "locations": [
+        "src/clients/mobile/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-TST-001",
+      "name": "Browser Access and Data Tests",
+      "version": "TBD",
+      "owner_role": "QA",
+      "category": "Test",
+      "status": "Planned",
+      "locations": [
+        "tests/prototype/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-REC-001",
+      "name": "Change Request Form and Change Log",
+      "version": "TBD",
+      "owner_role": "SCM",
+      "category": "SCM",
+      "status": "Planned",
+      "locations": [
+        "docs/scm/changes/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-REC-003",
+      "name": "Prototype Results and PCA and FCA Report",
+      "version": "TBD",
+      "owner_role": "QA",
+      "category": "Test",
+      "status": "Planned",
+      "locations": [
+        "docs/scm/verification/prototype/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-REL-001",
+      "name": "Initial Web Release and Notes",
+      "version": "v1.0 target",
+      "owner_role": "QA",
+      "category": "Release",
+      "status": "Planned",
+      "locations": [
+        "releases/v1.0/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-REL-002",
+      "name": "Updated Web Release and Notes",
+      "version": "v1.1 target",
+      "owner_role": "QA",
+      "category": "Release",
+      "status": "Planned",
+      "locations": [
+        "releases/v1.1/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    },
+    {
+      "ci_id": "GG-DOC-006",
+      "name": "Deploy and Recovery Guide",
+      "version": "TBD",
+      "owner_role": "QA",
+      "category": "User",
+      "status": "Planned",
+      "locations": [
+        "docs/operations/"
+      ],
+      "included_in_snapshot": false,
+      "note": ""
+    }
+  ]
+}
