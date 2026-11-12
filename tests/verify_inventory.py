@@ -80,6 +80,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--record", action="store_true")
     args = parser.parse_args()
+    if args.record and local_file(MANIFEST).exists():
+        parser.error("The snapshot is frozen. Create a new reviewed snapshot before recording new results.")
     result = verify(recording=args.record)
     if args.record:
         destination = local_file(RESULTS)

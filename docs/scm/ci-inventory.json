@@ -3,7 +3,7 @@
   "inventory_id": "GG-DOC-002",
   "version": "1.1",
   "date": "2026-11-12",
-  "snapshot_tag": "BL1-candidate-20261112",
+  "snapshot_tag": "BL1-candidate-20261112-r2",
   "items": [
     {
       "ci_id": "GG-DOC-001",
@@ -244,13 +244,14 @@
     },
     {
       "ci_id": "GG-CFG-003",
-      "name": "Repository Ignore Rules",
+      "name": "Repository File Rules",
       "version": "1.0",
       "owner_role": "SCM",
       "category": "Config",
       "status": "Packaged",
       "locations": [
-        ".gitignore"
+        ".gitignore",
+        ".gitattributes"
       ],
       "included_in_snapshot": true,
       "note": ""
