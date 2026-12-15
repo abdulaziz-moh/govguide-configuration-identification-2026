@@ -2,7 +2,13 @@
 
 Software Configuration Management Part I. Submission date 12 November 2026.
 
-## Submission documents
+## SCM Tool Identification and Demonstration
+
+[Group report and video, 15 December 2026](docs/scm/tools-demo/)
+
+Trace the two acceptance-case changes, check a temporary copy of the candidate and verify the archive.
+
+## Part I submission documents
 
 - [CI Inventory](docs/scm/govguide-ci-inventory.pdf)
 - [Identification and Naming Rules](docs/scm/govguide-ci-identification-rules.pdf)
