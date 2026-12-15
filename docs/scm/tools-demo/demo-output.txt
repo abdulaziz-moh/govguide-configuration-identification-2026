@@ -1,0 +1,44 @@
+1. Planning
+GG-DOC-001 Software Configuration Management Plan v1.4 / SCM
+GG-DOC-002 Configuration Item Inventory v1.1 / SCM
+GG-TST-002 Identification Check and Checklist v1.0 / QA
+
+2. Identification
+$ git rev-list -n 1 BL1-candidate-20261112-r3
+f67d5550dee3c18f56cec6332f93b2cc8aa812ce
+GG-SRC-101 Reference  Legacy Login UI Files
+GG-SRC-001 Planned    Web Sign In and Session Flow
+GG-SRC-002 Planned    Web Catalogue Search and Guide Details
+GG-TST-001 Planned    Browser Access and Data Tests
+
+3. Change control
+$ git log --merges --oneline f67d555..07abc69
+07abc69 Merge pull request #2 from abdulaziz-moh/feature/service-catalog
+8dc0390 Merge pull request #1 from abdulaziz-moh/feature/login
+GitHub PR #1   feature/login -> main   merged 8dc0390
+GitHub PR #2   feature/service-catalog -> main   merged 07abc69
+
+4. Status accounting
+$ git diff --name-status f67d555 07abc69
+A tests/acceptance-criteria/login.md
+  Cases: LOGIN-01, LOGIN-02, LOGIN-03
+A tests/acceptance-criteria/service-catalog.md
+  Cases: CAT-01, CAT-02, CAT-03
+CAT-03 expects: The guide shows the selected service's title, steps, and required documents.
+Six cases defined. Browser execution pending.
+
+5. Configuration audit
+$ python -I tests/verify_inventory.py  (in the extracted tag)
+PASS / 39 items / 19 included / 20 planned
+21 source hashes / 36 manifest entries / 7 required categories
+Changed temporary README.md -> AssertionError: README.md
+Restored original README.md -> PASS
+
+6. Release management
+$ git archive --format=zip BL1-candidate-20261112-r3
+ZIP contents match all 37 tracked files.
+Manifest SHA-256:
+96221a9cde3184bb02d6a6b2578a3a5172162ef25ee8e5531b69e032dfd0803f
+Archive SHA-256 for this run:
+75f6302a67a47ac1692e9b2540fbed94e85ff7e92355b2def8b2ff50d11b4606
+Candidate verified. BL1 approval and prototype release remain pending.
